@@ -260,7 +260,6 @@ prepare_marked_file "$tt_project/AGENTS.md" "$transaction/hook" "$transaction/ne
     '<!-- ThesisTrail:begin -->' '<!-- ThesisTrail:end -->'
 printf '%s\n' '# ThesisTrail:begin' '/backups/' '/setup-state' '/update-state' \
     '/.update-lock/' '/.apply.*/' '/.update-state.*' '/.thesis-trail.*' \
-    '/thesis-trail-interview-result.md' \
     '# ThesisTrail:end' > "$transaction/ignore-hook"
 prepare_marked_file "$tt_service/.gitignore" "$transaction/ignore-hook" "$transaction/new/4" \
     '# ThesisTrail:begin' '# ThesisTrail:end'

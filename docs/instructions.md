@@ -28,13 +28,14 @@ Read only the modules relevant to the task and session context. Reuse them withi
 
 ## Teacher interview
 
-A teacher can send the link to [the standalone interview](../instructions/teacher/interview.md) to a chat agent that can open it, or ask a local agent to run the same file. Both READMEs link to this single English-language script. The installed entry point routes an explicit teacher interview request directly to it, independently of student setup.
+Maintainers use the [teacher interview guide](teacher-interview.md) to collect feedback on student supervision. They can run it in the ThesisTrail source checkout or send a teacher the direct link for a standalone chat. The guide belongs to the repository's developer documentation, outside the installed instruction tree.
 
 Acceptance criteria:
 
 - With only the script and the conversation, the agent greets the teacher and asks the first question in their language. It asks one question at a time across four topics, reuses earlier answers, and allows skipping or finishing early.
 - The teacher receives `thesis-trail-interview-result.md` or one copyable Markdown block. A short summary in the teacher's language precedes a chronological transcript in the speakers' original words. The teacher can request corrections or omissions and decides whether to share it.
-- In the ThesisTrail source checkout, the result is saved at `thesis-trail-interview-result.md` and ignored by the root `.gitignore`. In a project with ThesisTrail installed, the result is saved at `.tt/thesis-trail-interview-result.md` and ignored by the managed block in `.tt/.gitignore`. Installation and updates supply the rule and preserve custom ignore rules.
+- In the ThesisTrail source checkout, the result is saved at `thesis-trail-interview-result.md` and ignored by the root `.gitignore`. Outside the source checkout, the teacher receives the result in the chat.
+- The user READMEs, installed entry point, and managed `.tt/` files contain no interview guide, links, or ignore rules.
 - The interview ends with that handoff. Changes to ThesisTrail guidance require a separate request.
 
 ## Adding domain instructions

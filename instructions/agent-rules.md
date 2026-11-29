@@ -4,8 +4,6 @@ Follow the student's requested scope and communicate in their language. Installa
 
 ## At the start of a session
 
-If a teacher asks to be interviewed about supervising coursework or theses, go directly to the [teacher interview](teacher/interview.md). The interview runs independently of the student session checks below.
-
 - Read the [release instructions](maintenance/updates.md) and follow the interval-limited check and explicit update consent. Do not repeat the check on every message.
 - If `.tt/setup-state` exists, read the [initial setup instructions](maintenance/project-setup.md) before topic onboarding. Pending setup takes priority within the student's requested scope; completed setup does not restart.
 - For substantive coursework or thesis work, read the [topic instructions](research/topic.md) and the existing project topic card. Reuse known context and accepted decisions.

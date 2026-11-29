@@ -62,11 +62,8 @@ If a follow-up would help, choose one important stage the teacher has yet to cov
 
 Return a separate file named `thesis-trail-interview-result.md`.
 
-- In a ThesisTrail source checkout, save the file at the repository root.
-- In a project with ThesisTrail installed, save it under `.tt/` at the project root.
-- In a standalone chat, return it as a downloadable file. If the chat cannot create files, provide the whole document in one copyable Markdown block.
-
-When working in a Git repository, check that Git ignores the destination before saving the transcript there. If it does not, use the chat handoff above.
+- In the ThesisTrail source checkout, save the file at the repository root after checking that Git ignores the destination.
+- In a chat without the source checkout, or if Git does not ignore the destination, return the result as a downloadable file in the chat. If the chat cannot create files, provide the whole document in one copyable Markdown block.
 
 1. **Brief summary.** Fill in the four sections from the teacher's answers. Preserve their qualifications and use their latest wording if they corrected themselves. For each mistake, include the circumstances, warning signs, or steps a student can take independently only if the teacher mentioned them. For the timeline, include only the stages discussed. Mark empty sections “Not discussed” in the language of the summary.
 2. **Full transcript.** Copy every turn in order, from the greeting until you prepare the file, including follow-ups, requests to skip, and corrections. Use the original message text or, for dictation, the transcription available in the chat. Check the questions and answers against the conversation before handing over the file.

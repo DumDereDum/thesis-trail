@@ -25,3 +25,7 @@
 - Do not install dependencies automatically.
 - Document required external utilities and check for them before changing files in the user's project.
 - Support macOS and Linux, accounting for differences between their standard utilities.
+
+## Teacher feedback
+
+- When asked to run a teacher interview for ThesisTrail, follow the [teacher interview guide](docs/teacher-interview.md).
