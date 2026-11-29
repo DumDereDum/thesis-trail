@@ -26,6 +26,16 @@ instructions/
 
 Read only the modules relevant to the task and session context. Reuse them within the conversation instead of loading the entire collection on every message. Initial setup and release checks retain their existing timing, consent, and ownership rules. A library session check still applies when a library exists and setup is not pending. Domain modules state when they apply, add their specific requirements without copying general rules, and are linked from the domain catalog.
 
+## Teacher interview
+
+A teacher can send the link to [the standalone interview](../instructions/teacher/interview.ru.md) to a chat agent that can open it, or ask a local agent to run the same file. Both READMEs link to this single Russian-language script. The installed entry point routes an explicit teacher interview request directly to it, independently of student setup.
+
+Acceptance criteria:
+
+- With only the script and the conversation, the agent greets the teacher and asks the first question in their language. It asks one question at a time across four topics, reuses earlier answers, and allows skipping or finishing early.
+- The teacher receives `thesis-trail-interview-result.md` or one copyable Markdown block. A short summary in the teacher's language precedes a chronological transcript in the speakers' original words. The teacher can request corrections or omissions and decides whether to share it.
+- The interview ends with that handoff. Changes to ThesisTrail guidance require a separate request.
+
 ## Adding domain instructions
 
 This section is for contributors and repository-maintenance agents. The installed [domain catalog](../instructions/domains/README.md) is for student agents selecting instructions, not for authoring the collection.
