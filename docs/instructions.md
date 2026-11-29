@@ -26,6 +26,18 @@ instructions/
 
 Read only the modules relevant to the task and session context. Reuse them within the conversation instead of loading the entire collection on every message. Initial setup and release checks retain their existing timing, consent, and ownership rules. A library session check still applies when a library exists and setup is not pending. Domain modules state when they apply, add their specific requirements without copying general rules, and are linked from the domain catalog.
 
+## Teacher interview
+
+Maintainers use the [teacher interview guide](teacher-interview.md) to collect feedback on student supervision. They can run it in the ThesisTrail source checkout or send a teacher the direct link for a standalone chat. The guide belongs to the repository's developer documentation, outside the installed instruction tree.
+
+Acceptance criteria:
+
+- With only the script and the conversation, the agent greets the teacher and asks the first question in their language. It asks one question at a time across four topics, reuses earlier answers, and allows skipping or finishing early.
+- The teacher receives `thesis-trail-interview-result.md` or one copyable Markdown block. A short summary in the teacher's language precedes a chronological transcript in the speakers' original words. The teacher can request corrections or omissions and decides whether to share it.
+- In the ThesisTrail source checkout, the result is saved at `thesis-trail-interview-result.md` and ignored by the root `.gitignore`. Outside the source checkout, the teacher receives the result in the chat.
+- The user READMEs, installed entry point, and managed `.tt/` files contain no interview guide, links, or ignore rules.
+- The interview ends with that handoff. Changes to ThesisTrail guidance require a separate request.
+
 ## Adding domain instructions
 
 This section is for contributors and repository-maintenance agents. The installed [domain catalog](../instructions/domains/README.md) is for student agents selecting instructions, not for authoring the collection.
