@@ -34,6 +34,7 @@ Acceptance criteria:
 
 - With only the script and the conversation, the agent greets the teacher and asks the first question in their language. It asks one question at a time across four topics, reuses earlier answers, and allows skipping or finishing early.
 - The teacher receives `thesis-trail-interview-result.md` or one copyable Markdown block. A short summary in the teacher's language precedes a chronological transcript in the speakers' original words. The teacher can request corrections or omissions and decides whether to share it.
+- In the ThesisTrail source checkout, the result is saved at `thesis-trail-interview-result.md` and ignored by the root `.gitignore`. In a project with ThesisTrail installed, the result is saved at `.tt/thesis-trail-interview-result.md` and ignored by the managed block in `.tt/.gitignore`. Installation and updates supply the rule and preserve custom ignore rules.
 - The interview ends with that handoff. Changes to ThesisTrail guidance require a separate request.
 
 ## Adding domain instructions

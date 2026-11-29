@@ -12,6 +12,8 @@
 
 Если у вас уже открыт проект с этой версией ThesisTrail, напишите агенту «Проведи со мной интервью преподавателя». В клоне репозитория сценарий лежит в `instructions/teacher/interview.md`, после установки — в `.tt/instructions/teacher/interview.md`.
 
+В клоне ThesisTrail итог сохраняется в корне как `thesis-trail-interview-result.md`, в проекте с установленным ThesisTrail — как `.tt/thesis-trail-interview-result.md`. В обоих случаях Git игнорирует этот файл.
+
 ## Установка
 
 Выполните в папке проекта. Нужны Bash, Git и curl. Команда выбирает самый свежий по дате тег версии.

@@ -12,6 +12,8 @@ The conversation takes 10–15 minutes and covers recurring student mistakes and
 
 If your project already has this version of ThesisTrail, ask your agent to “Run the teacher interview.” In a repository clone the script is at `instructions/teacher/interview.md`; in an installed project it is at `.tt/instructions/teacher/interview.md`.
 
+Git ignores the result file in either local setup. In a ThesisTrail clone it is saved as `thesis-trail-interview-result.md` at the root. In an installed project it is saved as `.tt/thesis-trail-interview-result.md`.
+
 ## Installation
 
 Run in your project directory. Requires Bash, Git, and curl. The command selects the most recent version tag by date.
