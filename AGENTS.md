@@ -2,7 +2,7 @@
 
 ## Language
 
-- Use English for repository content, including documentation, code comments, and script messages. The Russian README and the standalone teacher interview (`instructions/teacher/interview.ru.md`) are written in Russian.
+- Use English for repository content, including documentation, code comments, and script messages. `README.ru.md` is the Russian-language exception.
 
 ## Branches
 

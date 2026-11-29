@@ -28,7 +28,7 @@ Read only the modules relevant to the task and session context. Reuse them withi
 
 ## Teacher interview
 
-A teacher can send the link to [the standalone interview](../instructions/teacher/interview.ru.md) to a chat agent that can open it, or ask a local agent to run the same file. Both READMEs link to this single Russian-language script. The installed entry point routes an explicit teacher interview request directly to it, independently of student setup.
+A teacher can send the link to [the standalone interview](../instructions/teacher/interview.md) to a chat agent that can open it, or ask a local agent to run the same file. Both READMEs link to this single English-language script. The installed entry point routes an explicit teacher interview request directly to it, independently of student setup.
 
 Acceptance criteria:
 

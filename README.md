@@ -6,11 +6,11 @@ AI-agent instructions to help students prepare and defend coursework and theses,
 
 ## For teachers — take the interview
 
-Copy the [interview script link](instructions/teacher/interview.ru.md) into a chat with an AI agent that can open links. You can add “Interview me using this guide.” No installation is required.
+Copy the [interview script link](instructions/teacher/interview.md) into a chat with an AI agent that can open links. You can add “Interview me using this guide.” No installation is required.
 
 The conversation takes 10–15 minutes and covers recurring student mistakes and how to plan the work through the defense. The agent interviews you in your language and returns a Markdown summary and transcript. You decide whether to share it with ThesisTrail.
 
-If your project already has this version of ThesisTrail, ask your agent to “Run the teacher interview.” In a repository clone the script is at `instructions/teacher/interview.ru.md`; in an installed project it is at `.tt/instructions/teacher/interview.ru.md`.
+If your project already has this version of ThesisTrail, ask your agent to “Run the teacher interview.” In a repository clone the script is at `instructions/teacher/interview.md`; in an installed project it is at `.tt/instructions/teacher/interview.md`.
 
 ## Installation
 
